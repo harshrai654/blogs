@@ -1,0 +1,45 @@
+name: Update shelf
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - data/reading.yaml
+      - scripts/update-shelf.mjs
+      - .github/workflows/shelf.yaml
+  workflow_dispatch:
+
+concurrency:
+  group: shelf
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.GH_PAT }}
+          persist-credentials: true
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Fetch covers and metadata
+        run: node scripts/update-shelf.mjs
+
+      - name: Commit shelf metadata
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/shelf.json
+          if git diff --cached --quiet; then
+            echo "Shelf metadata already up to date."
+          else
+            git commit -m "Update shelf metadata"
+            git push
+          fi

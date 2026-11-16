@@ -38,6 +38,15 @@ rss:
   filename: "feed.xml"
   path: /
 
+menu:
+  main:
+    - name: Posts
+      url: /
+      weight: 1
+    - name: Shelf
+      url: /shelf/
+      weight: 2
+
 outputs:
   home:
     - HTML

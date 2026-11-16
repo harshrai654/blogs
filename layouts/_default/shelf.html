@@ -1,0 +1,60 @@
+{{- define "main" }}
+{{- $items := slice -}}
+{{- with site.Data.shelf }}{{ $items = .items }}{{ end -}}
+{{- $manga := where $items "kind" "manga" -}}
+{{- $books := where $items "kind" "book" -}}
+
+<header class="page-header">
+  <h1>{{ .Title }}</h1>
+  {{- with .Description }}
+  <div class="post-description">{{ . }}</div>
+  {{- end }}
+</header>
+
+<div class="shelf">
+  {{- if not $items }}
+  <p class="shelf-empty">Nothing on the shelf yet. Add a title to <code>data/reading.yaml</code> and push it.</p>
+  {{- else }}
+  <fieldset class="shelf-filters">
+    <legend class="shelf-sr">Show</legend>
+    <input class="shelf-radio" type="radio" name="shelf-filter" id="shelf-all" checked>
+    {{- if $manga }}<input class="shelf-radio" type="radio" name="shelf-filter" id="shelf-manga">{{ end }}
+    {{- if $books }}<input class="shelf-radio" type="radio" name="shelf-filter" id="shelf-book">{{ end }}
+    <div class="shelf-pills">
+      <label for="shelf-all">All <span>{{ len $items }}</span></label>
+      {{- if $manga }}<label for="shelf-manga">Manga <span>{{ len $manga }}</span></label>{{ end }}
+      {{- if $books }}<label for="shelf-book">Books <span>{{ len $books }}</span></label>{{ end }}
+    </div>
+
+    {{- if $manga }}
+    <section class="shelf-section" data-kind="manga">
+      <h2>Manga</h2>
+      <ul class="shelf-grid">
+        {{- range $manga }}{{ partial "shelf-card.html" . }}{{ end }}
+      </ul>
+    </section>
+    {{- end }}
+
+    {{- if $books }}
+    <section class="shelf-section" data-kind="book">
+      <h2>Books</h2>
+      <ul class="shelf-grid">
+        {{- range $books }}{{ partial "shelf-card.html" . }}{{ end }}
+      </ul>
+    </section>
+    {{- end }}
+  </fieldset>
+  {{- end }}
+
+  <p class="shelf-credit">
+    Add a title in <code>data/reading.yaml</code> and push.
+    Covers and details come from
+    <a href="https://anilist.co">AniList</a>,
+    <a href="https://openlibrary.org">Open Library</a>,
+    <a href="https://en.wikipedia.org">Wikipedia</a>, and Google Books.
+    {{- with site.Data.shelf.generated }}
+    Updated {{ (time .).Format "2 Jan 2006" }}.
+    {{- end }}
+  </p>
+</div>
+{{- end }}

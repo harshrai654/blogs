@@ -23,6 +23,15 @@ jobs:
           hugo-version: 'latest'
           extended: true
 
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Update shelf metadata
+        run: node scripts/update-shelf.mjs
+        continue-on-error: true
+
       - name: Build Hugo site
         run: hugo --minify --ignoreCache --buildDrafts --buildFuture
 

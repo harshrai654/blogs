@@ -1,0 +1,31 @@
+<li>
+  {{- if .url }}
+  <a class="shelf-card" href="{{ .url }}" target="_blank" rel="noopener noreferrer">
+  {{- else }}
+  <div class="shelf-card">
+  {{- end }}
+    <span class="shelf-cover"{{ with .coverColor }} style="--shelf-cover: {{ . }}"{{ end }}>
+      <span class="shelf-fallback" aria-hidden="true">{{ substr .title 0 1 }}</span>
+      {{- with .cover }}
+      <img src="{{ . }}" alt="" loading="lazy" decoding="async" width="200" height="300" onerror="this.remove()">
+      {{- end }}
+      {{- with .description }}
+      <span class="shelf-blurb" aria-hidden="true">{{ . }}</span>
+      {{- end }}
+    </span>
+    <span class="shelf-name">{{ .title }}</span>
+    {{- with .creators }}
+    <span class="shelf-by">{{ delimit . ", " }}</span>
+    {{- end }}
+    <span class="shelf-meta">
+      {{- with .year }}<span>{{ . }}</span>{{ end }}
+      {{- with .volumes }}<span>{{ . }} vols</span>{{ end }}
+      {{- with .pages }}<span>{{ . }} pages</span>{{ end }}
+      {{- if .score }}<span>★ {{ .score }}/{{ .scoreMax }}</span>{{ end }}
+    </span>
+  {{- if .url }}
+  </a>
+  {{- else }}
+  </div>
+  {{- end }}
+</li>

@@ -1,0 +1,447 @@
+{
+  "generated": "2026-11-16T06:07:57.078Z",
+  "items": [
+    {
+      "kind": "manga",
+      "resolved": true,
+      "input": {
+        "title": "One Punch Man",
+        "author": "",
+        "isbn": "",
+        "query": ""
+      },
+      "title": "One-Punch Man",
+      "creators": [
+        "ONE",
+        "Yuusuke Murata"
+      ],
+      "year": 2012,
+      "score": "8.4",
+      "scoreMax": 10,
+      "status": "RELEASING",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Sci-Fi",
+        "Supernatural"
+      ],
+      "description": "In this new action-comedy, everything about a young man named Saitama screams \"AVERAGE,\" from his lifeless expression, to his bald head, to his unimpressive physique. However, this average-looking fellow doesn't have your average problem... He's actually a superhero that's looking for tough opponents! The problem is,…",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx74347-sZpmNJ5xLwRK.jpg",
+      "url": "https://anilist.co/manga/74347",
+      "source": "anilist",
+      "sourceId": "74347"
+    },
+    {
+      "kind": "manga",
+      "resolved": true,
+      "input": {
+        "title": "Assassination Classroom",
+        "author": "",
+        "isbn": "",
+        "query": ""
+      },
+      "title": "Assassination Classroom",
+      "creators": [
+        "Yuusei Matsui"
+      ],
+      "year": 2012,
+      "volumes": 21,
+      "chapters": 188,
+      "score": "8.1",
+      "scoreMax": 10,
+      "status": "FINISHED",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Sci-Fi",
+        "Supernatural"
+      ],
+      "description": "Meet the would-be assassins of class 3-E: Sugino, who let his grades slip and got kicked off the baseball team. Karma, who’s doing well in his classes but keeps getting suspended for fighting. And Okuda, who lacks both academic and social skills, yet excels at one subject: chemistry. Who has the best chance of winning…",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx69883-zDt4DUXkQS5N.png",
+      "coverColor": "#f1ae43",
+      "url": "https://anilist.co/manga/69883",
+      "source": "anilist",
+      "sourceId": "69883"
+    },
+    {
+      "kind": "manga",
+      "resolved": true,
+      "input": {
+        "title": "Silver Spoon",
+        "author": "",
+        "isbn": "",
+        "query": ""
+      },
+      "title": "Silver Spoon",
+      "creators": [
+        "Hiromu Arakawa"
+      ],
+      "year": 2011,
+      "volumes": 15,
+      "chapters": 131,
+      "score": "8.2",
+      "scoreMax": 10,
+      "status": "FINISHED",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Slice of Life"
+      ],
+      "description": "Defying the expectations of family and teachers, Yuugo Hachiken chooses to leave the city and enroll at Ooezo Agricultural High School. Having always been at the top of his class, Yuugo assumes a rural school will be a breeze, but mucking out stables, gathering eggs, and chasing errant calves takes a lot out of…",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx55096-xdMg0fzQY52d.png",
+      "coverColor": "#f15043",
+      "url": "https://anilist.co/manga/55096",
+      "source": "anilist",
+      "sourceId": "55096"
+    },
+    {
+      "kind": "manga",
+      "resolved": true,
+      "input": {
+        "title": "Yotsuba&!",
+        "author": "",
+        "isbn": "",
+        "query": ""
+      },
+      "title": "Yotsuba&!",
+      "creators": [
+        "Kiyohiko Azuma"
+      ],
+      "year": 2003,
+      "score": "8.9",
+      "scoreMax": 10,
+      "status": "RELEASING",
+      "genres": [
+        "Comedy",
+        "Slice of Life"
+      ],
+      "description": "Hello! This is Koiwai Yotsuba, Yotsuba Koiwai...um, YOTSUBA! Yotsuba moved with Daddy to a new house from our old house waaaaaaay over there! And moving's fun 'cos people wave! (Ohhhh!!) And Yotsuba met these nice people next door and made friends to play with (one of 'em acted like one of those bad strangers Daddy…",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx30104-sUVzNlTWZ5cu.jpg",
+      "coverColor": "#e4a135",
+      "url": "https://anilist.co/manga/30104",
+      "source": "anilist",
+      "sourceId": "30104"
+    },
+    {
+      "kind": "manga",
+      "resolved": true,
+      "input": {
+        "title": "Barakamon",
+        "author": "",
+        "isbn": "",
+        "query": ""
+      },
+      "title": "Barakamon",
+      "creators": [
+        "Satsuki Yoshino"
+      ],
+      "year": 2008,
+      "volumes": 19,
+      "chapters": 146,
+      "score": "8.3",
+      "scoreMax": 10,
+      "status": "FINISHED",
+      "genres": [
+        "Comedy",
+        "Slice of Life"
+      ],
+      "description": "For a certain reason, a handsome, young calligrapher by the name of Seishuu Handa uproots himself and moves to an island on the westernmost edge of Japan. \"Sensei,\" as he comes to be known, is a city boy through and through, and has never experienced rural life until now. And by the looks of it, he has much to learn!…",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/nx47051-2Qdu2XyoAv1z.jpg",
+      "coverColor": "#e45d28",
+      "url": "https://anilist.co/manga/47051",
+      "source": "anilist",
+      "sourceId": "47051"
+    },
+    {
+      "kind": "manga",
+      "resolved": true,
+      "input": {
+        "title": "The Fable",
+        "author": "",
+        "isbn": "",
+        "query": ""
+      },
+      "title": "The Fable",
+      "creators": [
+        "Katsuhisa Minami"
+      ],
+      "year": 2014,
+      "volumes": 22,
+      "chapters": 240,
+      "score": "8.4",
+      "scoreMax": 10,
+      "status": "FINISHED",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "description": "When you're the infamous prodigy hitman known only as “Fable,” many things come easy. Being a normal person, however, isn't one of them. In fact, being told that he can't kill anyone for a while may just be the hardest job Fable’s ever taken...",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx94490-rdtpGHQHOHHC.jpg",
+      "coverColor": "#d6a16b",
+      "url": "https://anilist.co/manga/94490",
+      "source": "anilist",
+      "sourceId": "94490"
+    },
+    {
+      "kind": "manga",
+      "resolved": true,
+      "input": {
+        "title": "Fullmetal Alchemist",
+        "author": "",
+        "isbn": "",
+        "query": ""
+      },
+      "title": "Fullmetal Alchemist",
+      "creators": [
+        "Hiromu Arakawa"
+      ],
+      "year": 2001,
+      "volumes": 27,
+      "chapters": 116,
+      "score": "8.9",
+      "scoreMax": 10,
+      "status": "FINISHED",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Drama"
+      ],
+      "description": "Alchemy tore the Elric brothers’ bodies apart. Can their bond make them whole again? In this world, alchemists are those who study and perform the art of alchemical transmutation—the science of manipulating and transforming matter. They are bounded by the Law of Equivalent Exchange: in order to gain something, one…",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx30025-mpPVpCKFTowt.png",
+      "coverColor": "#f1ae5d",
+      "url": "https://anilist.co/manga/30025",
+      "source": "anilist",
+      "sourceId": "30025"
+    },
+    {
+      "kind": "manga",
+      "resolved": true,
+      "input": {
+        "title": "Space Brothers",
+        "author": "",
+        "isbn": "",
+        "query": ""
+      },
+      "title": "Space Brothers",
+      "creators": [
+        "Chuuya Koyama"
+      ],
+      "year": 2007,
+      "volumes": 46,
+      "chapters": 432,
+      "score": "8.6",
+      "scoreMax": 10,
+      "status": "FINISHED",
+      "genres": [
+        "Sci-Fi",
+        "Slice of Life"
+      ],
+      "description": "Two brothers looked to the starry skies as children and made a promise ... Now, in the year 2025, the younger brother, Hibito, is carrying his out. He is an astronaut who has been selected as a crew member for mankind’s first long-term base on the moon. Meanwhile, the older brother, Mutta, has just been fired from his…",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx44483-j8urUUmaCOaD.jpg",
+      "coverColor": "#e46b50",
+      "url": "https://anilist.co/manga/44483",
+      "source": "anilist",
+      "sourceId": "44483"
+    },
+    {
+      "kind": "manga",
+      "resolved": true,
+      "input": {
+        "title": "Alice in Borderland",
+        "author": "",
+        "isbn": "",
+        "query": ""
+      },
+      "title": "Alice in Borderland",
+      "creators": [
+        "Haro Aso"
+      ],
+      "year": 2010,
+      "volumes": 18,
+      "chapters": 87,
+      "score": "8.2",
+      "scoreMax": 10,
+      "status": "FINISHED",
+      "genres": [
+        "Action",
+        "Drama",
+        "Horror",
+        "Psychological"
+      ],
+      "description": "Eighteen-year-old Ryohei Arisu is sick of his life. School sucks, his love life is a joke, and his future feels like impending doom. As he struggles to exist in a world that can’t be bothered with him, Ryohei feels like everything would be better if he were anywhere else. When a strange fireworks show transports him…",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/nx63031-lE9pKD3cpmVK.jpg",
+      "coverColor": "#e46b43",
+      "url": "https://anilist.co/manga/63031",
+      "source": "anilist",
+      "sourceId": "63031"
+    },
+    {
+      "kind": "manga",
+      "resolved": true,
+      "input": {
+        "title": "GTO",
+        "author": "",
+        "isbn": "",
+        "query": ""
+      },
+      "title": "GTO: Great Teacher Onizuka",
+      "creators": [
+        "Tooru Fujisawa"
+      ],
+      "year": 1997,
+      "volumes": 25,
+      "chapters": 208,
+      "score": "8.6",
+      "scoreMax": 10,
+      "status": "FINISHED",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Drama",
+        "Ecchi"
+      ],
+      "description": "Former juvenile delinquent Onizuka finds himself thrust into to role of high school teacher, facing students who behave just as he used to and an administration that doesn't trust him. Using the brash an unorthodox methods he picked up in his youth, Onizuka manages to reach through to his kids and help them with their…",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx30336-KWTPMwsNTeSa.png",
+      "coverColor": "#e4bb5d",
+      "url": "https://anilist.co/manga/30336",
+      "source": "anilist",
+      "sourceId": "30336"
+    },
+    {
+      "kind": "book",
+      "resolved": true,
+      "input": {
+        "title": "Recursion",
+        "author": "Blake Crouch",
+        "isbn": "",
+        "query": ""
+      },
+      "title": "Recursion",
+      "creators": [
+        "Blake Crouch"
+      ],
+      "year": 2019,
+      "pages": 352,
+      "score": "4.0",
+      "scoreMax": 5,
+      "description": "Memory makes reality. That’s what New York City cop Barry Sutton is learning as he investigates the devastating phenomenon the media has dubbed False Memory Syndrome—a mysterious affliction that drives its victims mad with memories of a life they never lived. That's what neuroscientist Helena Smith believes. It’s why…",
+      "cover": "https://covers.openlibrary.org/b/id/8748478-L.jpg",
+      "url": "https://openlibrary.org/works/OL20073906W",
+      "source": "openlibrary",
+      "sourceId": "/works/OL20073906W"
+    },
+    {
+      "kind": "book",
+      "resolved": true,
+      "input": {
+        "title": "Daemon",
+        "author": "Daniel Suarez",
+        "isbn": "",
+        "query": ""
+      },
+      "title": "Daemon",
+      "creators": [
+        "Daniel Suarez"
+      ],
+      "year": 2009,
+      "pages": 540,
+      "score": "4.1",
+      "scoreMax": 5,
+      "description": "Already an underground sensation, a high-tech thriller for the wireless age that explores the unthinkable consequences of a computer program running without human control—a daemon—designed to dismantle society and bring about a new world order. Technology controls almost everything in our modern-day world, from remote…",
+      "cover": "https://covers.openlibrary.org/b/id/6404884-L.jpg",
+      "url": "https://openlibrary.org/works/OL13646905W",
+      "source": "openlibrary",
+      "sourceId": "/works/OL13646905W"
+    },
+    {
+      "kind": "book",
+      "resolved": true,
+      "input": {
+        "title": "Dark Matter",
+        "author": "Blake Crouch",
+        "isbn": "",
+        "query": ""
+      },
+      "title": "Dark Matter",
+      "creators": [
+        "Blake Crouch"
+      ],
+      "year": 2016,
+      "pages": 366,
+      "score": "4.0",
+      "scoreMax": 5,
+      "description": "One night after an evening out, Jason Dessen, forty-year-old physics professor living with his wife and son in Chicago, is kidnapped at gunpoint by a masked man, driven to an abandoned industrial site and injected with a powerful drug. As he wakes, a man Jason's never met smiles down at him and says, \"Welcome back, my…",
+      "cover": "https://covers.openlibrary.org/b/id/7436634-L.jpg",
+      "url": "https://openlibrary.org/works/OL17358795W",
+      "source": "openlibrary",
+      "sourceId": "/works/OL17358795W"
+    },
+    {
+      "kind": "book",
+      "resolved": true,
+      "input": {
+        "title": "How Prime Ministers Decide",
+        "author": "Neerja Chowdhury",
+        "isbn": "9789390652457",
+        "query": ""
+      },
+      "title": "How Prime Ministers Decide",
+      "creators": [
+        "Neerja Chowdhury"
+      ],
+      "year": 2023,
+      "pages": 608,
+      "description": "India's prime ministers have taken decisions that changed the course of the country's history. This book by Neerja Chowdhury, an award-winning journalist and political commentator, goes beyond the news headlines to provide an eye-opening account of how some of the most important political decisions in independent…",
+      "cover": "https://books.google.com/books/content?id=d8wX0AEACAAJ&printsec=frontcover&img=1&zoom=1&h=600",
+      "url": "https://books.google.com/books?id=d8wX0AEACAAJ",
+      "source": "googlebooks",
+      "sourceId": "d8wX0AEACAAJ"
+    },
+    {
+      "kind": "book",
+      "resolved": true,
+      "input": {
+        "title": "The Three-Body Problem",
+        "author": "Liu Cixin",
+        "isbn": "9780765382030",
+        "query": ""
+      },
+      "title": "The Three-Body Problem",
+      "creators": [
+        "Liu Cixin"
+      ],
+      "year": 2008,
+      "description": "The Three-Body Problem is a 2008 novel by the Chinese hard science fiction author Liu Cixin. It is the first novel in the Remembrance of Earth's Past trilogy. The series portrays a fictional past, present, and future wherein Earth encounters an alien civilization from a nearby system of three Sun-like stars orbiting…",
+      "cover": "https://covers.openlibrary.org/b/isbn/9780765382030-L.jpg",
+      "url": "https://en.wikipedia.org/wiki/The_Three-Body_Problem_(novel)",
+      "source": "wikipedia",
+      "sourceId": "31440148"
+    },
+    {
+      "kind": "book",
+      "resolved": true,
+      "input": {
+        "title": "Project Hail Mary",
+        "author": "Andy Weir",
+        "isbn": "",
+        "query": ""
+      },
+      "title": "Project Hail Mary",
+      "creators": [
+        "Andy Weir"
+      ],
+      "year": 2021,
+      "pages": 496,
+      "score": "4.5",
+      "scoreMax": 5,
+      "description": "Ryland Grace is the sole survivor on a desperate, last-chance mission–and if he fails, humanity and the earth itself will perish. Except that right now, he doesn’t know that. He can’t even remember his own name, let alone the nature of his assignment or how to complete it. All he knows is that he’s been asleep for a…",
+      "cover": "https://covers.openlibrary.org/b/id/11200092-L.jpg",
+      "url": "https://openlibrary.org/works/OL21745884W",
+      "source": "openlibrary",
+      "sourceId": "/works/OL21745884W"
+    }
+  ]
+}

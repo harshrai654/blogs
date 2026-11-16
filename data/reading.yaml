@@ -1,0 +1,40 @@
+# Shelf
+#
+# Add a title under manga or books, then push this file to main.
+# The shelf workflow looks up the cover and details, then the site rebuilds.
+#
+#   - title: Title As Published
+#     author: Author Name    # books: add this when the title is common
+#     isbn: "9780000000000"  # optional, when search is not enough
+#     query: alternate name  # optional search phrase
+#
+# Preview locally: node scripts/update-shelf.mjs
+# Look everything up again: node scripts/update-shelf.mjs --refresh
+
+manga:
+  - title: One Punch Man
+  - title: Assassination Classroom
+  - title: Silver Spoon
+  - title: Yotsuba&!
+  - title: Barakamon
+  - title: The Fable
+  - title: Fullmetal Alchemist
+  - title: Space Brothers
+  - title: Alice in Borderland
+  - title: GTO
+
+books:
+  - title: Recursion
+    author: Blake Crouch
+  - title: Daemon
+    author: Daniel Suarez
+  - title: Dark Matter
+    author: Blake Crouch
+  - title: How Prime Ministers Decide
+    author: Neerja Chowdhury
+    isbn: "9789390652457"
+  - title: The Three-Body Problem
+    author: Liu Cixin
+    isbn: "9780765382030"
+  - title: Project Hail Mary
+    author: Andy Weir
