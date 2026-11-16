@@ -44,17 +44,70 @@
     </section>
     {{- end }}
   </fieldset>
-  {{- end }}
+  <dialog id="shelf-dialog" class="shelf-dialog" aria-labelledby="shelf-dialog-title">
+    <button type="button" class="shelf-dialog-close" data-close aria-label="Close">×</button>
+    <div class="shelf-dialog-top">
+      <img class="shelf-dialog-cover" data-field="cover" alt="" width="92" height="138" hidden>
+      <div class="shelf-dialog-copy">
+        <h2 id="shelf-dialog-title" data-field="title"></h2>
+        <p class="shelf-dialog-by" data-field="by"></p>
+        <p class="shelf-dialog-meta" data-field="meta"></p>
+      </div>
+    </div>
+    <p class="shelf-dialog-desc" data-field="desc"></p>
+    <a class="shelf-dialog-link" data-field="link" target="_blank" rel="noopener noreferrer"></a>
+  </dialog>
+  <script>
+    (function () {
+      var dialog = document.getElementById("shelf-dialog");
+      if (!dialog || !dialog.showModal) return;
+      var cover = dialog.querySelector("[data-field='cover']");
+      var title = dialog.querySelector("[data-field='title']");
+      var by = dialog.querySelector("[data-field='by']");
+      var meta = dialog.querySelector("[data-field='meta']");
+      var desc = dialog.querySelector("[data-field='desc']");
+      var link = dialog.querySelector("[data-field='link']");
 
-  <p class="shelf-credit">
-    Add a title in <code>data/reading.yaml</code> and push.
-    Covers and details come from
-    <a href="https://anilist.co">AniList</a>,
-    <a href="https://openlibrary.org">Open Library</a>,
-    <a href="https://en.wikipedia.org">Wikipedia</a>, and Google Books.
-    {{- with site.Data.shelf.generated }}
-    Updated {{ (time .).Format "2 Jan 2006" }}.
-    {{- end }}
-  </p>
+      function fill(node, value) {
+        node.textContent = value || "";
+        node.hidden = !value;
+      }
+
+      document.querySelector(".shelf").addEventListener("click", function (event) {
+        var button = event.target.closest(".shelf-details");
+        if (!button) return;
+        fill(title, button.getAttribute("data-title"));
+        fill(by, button.getAttribute("data-creators"));
+        fill(meta, button.getAttribute("data-meta"));
+        fill(desc, button.getAttribute("data-description"));
+        var image = button.getAttribute("data-cover");
+        if (image) {
+          cover.src = image;
+          cover.hidden = false;
+        } else {
+          cover.removeAttribute("src");
+          cover.hidden = true;
+        }
+        var url = button.getAttribute("data-url");
+        if (url) {
+          link.href = url;
+          link.textContent = button.getAttribute("data-link-label") || "Open";
+          link.hidden = false;
+        } else {
+          link.hidden = true;
+        }
+        dialog.showModal();
+      });
+
+      dialog.querySelector("[data-close]").addEventListener("click", function () {
+        dialog.close();
+      });
+
+      dialog.addEventListener("click", function (event) {
+        if (event.target === dialog) dialog.close();
+      });
+    })();
+  </script>
+  {{- end }}
 </div>
 {{- end }}

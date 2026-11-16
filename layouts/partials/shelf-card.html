@@ -1,4 +1,12 @@
-<li>
+{{- $sources := dict "anilist" "AniList" "openlibrary" "Open Library" "wikipedia" "Wikipedia" "googlebooks" "Google Books" -}}
+{{- $linkLabel := "" -}}
+{{- with index $sources .source }}{{ $linkLabel = printf "View on %s" . }}{{ end -}}
+{{- $meta := slice -}}
+{{- with .year }}{{ $meta = $meta | append (printf "%v" .) }}{{ end -}}
+{{- with .volumes }}{{ $meta = $meta | append (printf "%v vols" .) }}{{ end -}}
+{{- with .pages }}{{ $meta = $meta | append (printf "%v pages" .) }}{{ end -}}
+{{- if .score }}{{ $meta = $meta | append (printf "★ %v/%v" .score .scoreMax) }}{{ end -}}
+<li class="shelf-item">
   {{- if .url }}
   <a class="shelf-card" href="{{ .url }}" target="_blank" rel="noopener noreferrer">
   {{- else }}
@@ -8,9 +16,6 @@
       <span class="shelf-fallback" aria-hidden="true">{{ substr .title 0 1 }}</span>
       {{- with .cover }}
       <img src="{{ . }}" alt="" loading="lazy" decoding="async" width="200" height="300" onerror="this.remove()">
-      {{- end }}
-      {{- with .description }}
-      <span class="shelf-blurb" aria-hidden="true">{{ . }}</span>
       {{- end }}
     </span>
     <span class="shelf-name">{{ .title }}</span>
@@ -27,5 +32,22 @@
   </a>
   {{- else }}
   </div>
+  {{- end }}
+  {{- with .description }}
+  <button
+    type="button"
+    class="shelf-details"
+    aria-haspopup="dialog"
+    aria-controls="shelf-dialog"
+    aria-label="Description of {{ $.title }}"
+    data-title="{{ $.title }}"
+    data-creators="{{ delimit $.creators ", " }}"
+    data-meta="{{ delimit $meta " · " }}"
+    data-description="{{ . }}"
+    data-cover="{{ $.cover }}"
+    data-url="{{ $.url }}"
+    data-link-label="{{ $linkLabel }}">
+    About
+  </button>
   {{- end }}
 </li>
