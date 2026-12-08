@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-16T06:07:57.078Z",
+  "generated": "2026-12-08T17:36:04.263Z",
   "items": [
     {
       "kind": "manga",
@@ -309,6 +309,69 @@
       "url": "https://anilist.co/manga/30336",
       "source": "anilist",
       "sourceId": "30336"
+    },
+    {
+      "kind": "manga",
+      "resolved": true,
+      "input": {
+        "title": "Slam Dunk",
+        "author": "",
+        "isbn": "",
+        "query": ""
+      },
+      "title": "Slam Dunk",
+      "creators": [
+        "Takehiko Inoue"
+      ],
+      "year": 1990,
+      "volumes": 31,
+      "chapters": 276,
+      "score": "9.0",
+      "scoreMax": 10,
+      "status": "FINISHED",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Sports"
+      ],
+      "description": "Hanamichi Sakuragi's got no game with girls--none at all! It doesn't help that he's known for throwing down at a moment's notice and always coming out on top. A hopeless bruiser, he's been rejected by 50 girls in a row! All that changes when he meets the girl of his dreams, Haruko, and she's actually not afraid of…",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx30051-5KJyPlO7z5F4.png",
+      "coverColor": "#f18650",
+      "url": "https://anilist.co/manga/30051",
+      "source": "anilist",
+      "sourceId": "30051"
+    },
+    {
+      "kind": "manga",
+      "resolved": true,
+      "input": {
+        "title": "20th Century Boys",
+        "author": "",
+        "isbn": "",
+        "query": ""
+      },
+      "title": "20th Century Boys",
+      "creators": [
+        "Naoki Urasawa"
+      ],
+      "year": 1999,
+      "volumes": 22,
+      "chapters": 249,
+      "score": "8.8",
+      "scoreMax": 10,
+      "status": "FINISHED",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Psychological",
+        "Sci-Fi"
+      ],
+      "description": "Humanity, having faced extinction at the end of the 20th century, would not have entered the new millennium if it weren't for them. In 1969, during their youth, they created a symbol. In 1997, as the coming disaster slowly starts to unfold, that symbol returns. This is the story of a group of boys who try to save the…",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx30003-E84fwIh22LAQ.jpg",
+      "coverColor": "#e4c943",
+      "url": "https://anilist.co/manga/30003",
+      "source": "anilist",
+      "sourceId": "30003"
     },
     {
       "kind": "book",
