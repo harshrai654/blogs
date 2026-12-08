@@ -1,6 +1,7 @@
 {{- define "main" }}
 {{- $items := slice -}}
-{{- with site.Data.shelf }}{{ $items = .items }}{{ end -}}
+{{- $raw := os.ReadFile "data/shelf.json" -}}
+{{- with transform.Unmarshal (resources.FromString "shelf.json" $raw) }}{{ $items = .items }}{{ end -}}
 {{- $manga := where $items "kind" "manga" -}}
 {{- $books := where $items "kind" "book" -}}
 
